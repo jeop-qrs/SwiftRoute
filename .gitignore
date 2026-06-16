@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# SQLite sidekick files (WAL mode)
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
